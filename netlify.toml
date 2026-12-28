@@ -1,0 +1,10 @@
+# Netlify settings. The site is plain HTML, CSS and JavaScript, so there is
+# nothing to build: Netlify serves the files as they are.
+[build]
+  publish = "."
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "no-referrer"
