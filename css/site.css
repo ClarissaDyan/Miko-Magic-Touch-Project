@@ -359,4 +359,10 @@ dialog p{margin-top:8px}
 @media(max-width:767px) and (max-height:700px){.guess-pic{min-height:104px;padding-bottom:12px}.guess-pic .obj{height:84px}.guess-pic i{bottom:-108px}}
 @media(max-width:379px){.brand strong{font-size:16px}.lang button{font-size:14px;padding:0 8px}.stack-art{grid-template-columns:minmax(0,40fr) minmax(0,60fr)}.pill{font-size:14px;padding:8px 7px;gap:5px}.tall .pill{font-size:17px;padding:8px 14px;gap:12px}.dock-go .btn{font-size:16px}}
 @media(max-height:560px){#top,.dock{position:static}}
+/* Netlify's free plan pins a badge (about 175 x 38 px) to the bottom right corner. Keep it off the dock buttons. */
+@media(min-width:1181px){body:has(#nl-badge-frame) .dock-in{padding-right:max(0px,210px - (100vw - min(1160px,100vw - 40px))/2)}}
+@media(max-width:1180px){
+  body:has(#nl-badge-frame) .dock-in{padding-bottom:64px}
+  body:has(#nl-badge-frame) #page>:not(.dock) :is(a,button,input,textarea,summary){scroll-margin-bottom:220px}
+}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
